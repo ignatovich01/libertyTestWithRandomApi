@@ -10,6 +10,7 @@ export default function FavoritePage() {
    const dispatch = useDispatch();
    const favorites = useSelector((state) => state.favorites.favorites);
 
+   1
    if (favorites.length > 0) {
       return (
          <div>
