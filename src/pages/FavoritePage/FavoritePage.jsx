@@ -20,7 +20,7 @@ export default function FavoritePage() {
                   dispatch(resetFavorites());
                }}
             >
-               123123
+               12312 312 3123 123
                Reset all favorites
             </Button>
             <div style={{ display: 'flex', flexWrap: 'wrap' }}>
