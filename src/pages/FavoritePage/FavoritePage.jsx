@@ -10,7 +10,7 @@ export default function FavoritePage() {
    const dispatch = useDispatch();
    const favorites = useSelector((state) => state.favorites.favorites);
 
-   1
+   
    if (favorites.length > 0) {
       return (
          <div>
@@ -20,6 +20,7 @@ export default function FavoritePage() {
                   dispatch(resetFavorites());
                }}
             >
+               123123
                Reset all favorites
             </Button>
             <div style={{ display: 'flex', flexWrap: 'wrap' }}>
